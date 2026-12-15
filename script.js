@@ -1,35 +1,19 @@
 document.addEventListener('DOMContentLoaded', () => {
-    const cards = document.querySelectorAll('.skill-card');
-    const modal = document.getElementById('modal');
-    const modalTitle = document.getElementById('modal-title');
-    const modalDesc = document.getElementById('modal-desc');
-    const closeBtn = document.querySelector('.modal__close');
+    const cards = document.querySelectorAll('.flip-card');
 
     cards.forEach(card => {
-        card.addEventListener('click', () => {
-            const title = card.getAttribute('data-title');
-            const desc = card.getAttribute('data-desc');
-            modalTitle.textContent = title;
-            modalDesc.textContent = desc;
-            modal.classList.add('active');
+        const toggle = () => {
+            const isFlipped = card.classList.toggle('flipped');
+            card.setAttribute('aria-expanded', isFlipped ? 'true' : 'false');
+        };
+
+        card.addEventListener('click', toggle);
+
+        card.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                toggle();
+            }
         });
-    });
-
-    const closeModal = () => {
-        modal.classList.remove('active');
-    };
-
-    closeBtn.addEventListener('click', closeModal);
-
-    modal.addEventListener('click', (e) => {
-        if (e.target === modal) {
-            closeModal();
-        }
-    });
-
-    document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && modal.classList.contains('active')) {
-            closeModal();
-        }
     });
 });
