@@ -3,17 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Сайт-визитка Степана Б.А., студента 4 курса Академии IT TOP">
-    <title>Степан Б.А. — Сайт-визитка</title>
+    <meta name="description" content="Сайт-визитка Байрамова Степана Александровича, студента 4 курса Академии IT TOP">
+    <title>Байрамов Степан Александрович — Сайт-визитка</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <header class="header">
         <nav class="nav" aria-label="Основная навигация">
-            <a href="#hero" class="nav__logo">СБ</a>
+            <a href="#hero" class="nav__logo">БСА</a>
             <ul class="nav__list">
                 <li><a href="#about">О себе</a></li>
+                <li><a href="#projects">Проекты</a></li>
                 <li><a href="#skills">Навыки</a></li>
                 <li><a href="#contacts">Контакты</a></li>
             </ul>
@@ -23,8 +24,9 @@
     <main>
         <section id="hero" class="hero">
             <div class="hero__content">
-                <h1 class="hero__title">Степан Б.А.</h1>
-                <p class="hero__subtitle">Студент 4 курса Академии IT TOP. Разрабатываю десктопные приложения на C# и WPF.</p>
+                <div class="hero__avatar" aria-hidden="true">БС</div>
+                <h1 class="hero__title">Байрамов Степан Александрович</h1>
+                <p class="hero__subtitle">Студент 4 курса Академии IT TOP. Пишу на C#, разбираюсь с WPF.</p>
                 <a href="#contacts" class="btn">Связаться со мной</a>
             </div>
         </section>
@@ -32,27 +34,48 @@
         <section id="about" class="section">
             <h2 class="section__title">О себе</h2>
             <div class="section__content">
-                <p>Меня зовут Степан, я учусь на 4 курсе Академии IT TOP. Моё основное направление — разработка на C#: десктопные приложения, работа с логикой, структурами данных и объектно-ориентированным подходом.</p>
-                <p>Больше всего мне нравится WPF — я люблю продумывать архитектуру приложения, связывать данные с интерфейсом через привязки и делать так, чтобы программа была удобной и отзывчивой. Веб-разработка и вёрстка — не моя сильная сторона, HTML и CSS я изучаю только в рамках учебной программы.</p>
-                <p>В учебных проектах я уделяю внимание чистоте кода, разделению логики и представления, а также аккуратной работе с Git. Считаю, что хорошее приложение начинается с понятной архитектуры, а не с красивой картинки.</p>
+                <p>Меня зовут Степан, учусь на 4 курсе Академии IT TOP. Основное направление — C#, больше всего нравится работать с WPF.</p>
+                <p>В учёбе проходили ООП, коллекции, LINQ, привязки данных и работу с файлами. Веб-разработка даётся тяжелее, HTML и CSS знаю на базовом уровне — хватило для этого сайта.</p>
+                <p>В свободное время стараюсь писать больше учебных проектов на C#, чтобы набить руку.</p>
             </div>
         </section>
 
-        <section id="skills" class="section section--alt">
+        <section id="projects" class="section section--alt">
+            <h2 class="section__title">Учебные проекты</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <h3 class="project-card__title">Учёт задач на WPF</h3>
+                    <p class="project-card__desc">Небольшая программа для списка задач. Записи можно добавлять, менять, удалять и фильтровать. Интерфейс на XAML, данные подключены через Binding, логика вынесена по MVVM. Список сохраняется в файл.</p>
+                    <p class="project-card__tech">C#, WPF, XAML, MVVM</p>
+                </article>
+                <article class="project-card">
+                    <h3 class="project-card__title">Библиотека классов и LINQ</h3>
+                    <p class="project-card__desc">Учебная работа по ООП: несколько классов с наследованием и интерфейсами. Плюс сортировка, фильтрация и группировка коллекций через LINQ.</p>
+                    <p class="project-card__tech">C#, ООП, LINQ, коллекции</p>
+                </article>
+                <article class="project-card">
+                    <h3 class="project-card__title">Сайт-визитка</h3>
+                    <p class="project-card__desc">Эта страница. Сделана на HTML и CSS, навыки открываются по клику. Код лежит в GitHub, опубликовано через GitHub Pages.</p>
+                    <p class="project-card__tech">HTML5, CSS3, JavaScript, Git</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="skills" class="section">
             <h2 class="section__title">Навыки</h2>
             <ul class="skills-grid" role="list">
-                <li class="skill-card" data-title="C# и .NET" data-desc="Мощный язык программирования от Microsoft и платформа для создания приложений под Windows, веб-сервисов и игр.">C# и .NET</li>
-                <li class="skill-card" data-title="WPF и XAML" data-desc="Технология для создания красивых десктопных интерфейсов на Windows с использованием языка разметки XAML.">WPF и XAML</li>
-                <li class="skill-card" data-title="ООП" data-desc="Объектно-ориентированное программирование. Подход, при котором код строится вокруг объектов и классов.">ООП и паттерны проектирования</li>
-                <li class="skill-card" data-title="LINQ" data-desc="Языковая интеграция запросов. Позволяет удобно фильтровать и сортировать коллекции данных прямо в коде.">Работа с коллекциями и LINQ</li>
-                <li class="skill-card" data-title="Git и GitHub" data-desc="Система контроля версий и облачный сервис для хранения кода, отслеживания изменений и совместной работы.">Git и GitHub</li>
-                <li class="skill-card" data-title="Visual Studio" data-desc="Главная среда разработки (IDE) от Microsoft для создания программ на C# и других языках.">Visual Studio</li>
-                <li class="skill-card" data-title="HTML/CSS" data-desc="Языки разметки и стилизации для создания веб-страниц. Изучаются в рамках учебной программы.">Базовые HTML/CSS (в рамках учёбы)</li>
-                <li class="skill-card" data-title="Архитектура" data-desc="Понимание того, как правильно разделять программу на части (логику, интерфейс, данные), чтобы код было легко поддерживать.">Понимание архитектуры приложений</li>
+                <li class="skill-card" data-title="C# и .NET" data-desc="Основной язык и платформа для учебных проектов.">C# и .NET</li>
+                <li class="skill-card" data-title="WPF и XAML" data-desc="Десктопные интерфейсы и привязка данных.">WPF и XAML</li>
+                <li class="skill-card" data-title="ООП" data-desc="Классы, наследование, интерфейсы, базовые паттерны.">ООП и паттерны проектирования</li>
+                <li class="skill-card" data-title="LINQ" data-desc="Фильтрация, сортировка и группировка коллекций.">Работа с коллекциями и LINQ</li>
+                <li class="skill-card" data-title="Git и GitHub" data-desc="Коммиты, пуш и публикация проектов.">Git и GitHub</li>
+                <li class="skill-card" data-title="Visual Studio" data-desc="Основная среда разработки.">Visual Studio</li>
+                <li class="skill-card" data-title="HTML/CSS" data-desc="Базовый уровень, в рамках учёбы.">Базовые HTML/CSS (в рамках учёбы)</li>
+                <li class="skill-card" data-title="Архитектура" data-desc="Стараюсь делить код на логику, интерфейс и данные.">Понимание архитектуры приложений</li>
             </ul>
         </section>
 
-        <section id="contacts" class="section">
+        <section id="contacts" class="section section--alt">
             <h2 class="section__title">Контакты</h2>
             <ul class="contacts-list" role="list">
                 <li>
@@ -72,7 +95,7 @@
     </main>
 
     <footer class="footer">
-        <p>&copy; 2026 Степан Б.А. Учебный проект, Академия IT TOP.</p>
+        <p>&copy; 2026 Байрамов Степан Александрович. Учебный проект, Академия IT TOP.</p>
     </footer>
 
     <div id="modal" class="modal">

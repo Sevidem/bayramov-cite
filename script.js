@@ -9,10 +9,8 @@ document.addEventListener('DOMContentLoaded', () => {
         card.addEventListener('click', () => {
             const title = card.getAttribute('data-title');
             const desc = card.getAttribute('data-desc');
-
             modalTitle.textContent = title;
             modalDesc.textContent = desc;
-
             modal.classList.add('active');
         });
     });
