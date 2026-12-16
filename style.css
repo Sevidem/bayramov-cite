@@ -326,11 +326,96 @@ a {
     border-color: var(--color-accent);
 }
 
+.faq-list {
+    max-width: 720px;
+    margin-top: 1rem;
+}
+
+.faq-item {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    margin-bottom: 0.75rem;
+    overflow: hidden;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .faq-item.active {
+        border-color: var(--color-accent);
+        box-shadow: var(--shadow);
+    }
+
+.faq-question {
+    width: 100%;
+    text-align: left;
+    background: none;
+    border: none;
+    padding: 1rem 1.25rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--color-text);
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: inherit;
+    transition: background-color 0.2s ease;
+}
+
+    .faq-question:hover {
+        background-color: rgba(15, 118, 110, 0.04);
+    }
+
+.faq-icon {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--color-accent-soft);
+    color: var(--color-accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-left: 0.75rem;
+    transition: transform 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+}
+
+.faq-item.active .faq-icon {
+    transform: rotate(45deg);
+    background: var(--color-accent);
+    color: #fff;
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s ease;
+    padding: 0 1.25rem;
+    color: var(--color-muted);
+    font-size: 0.95rem;
+}
+
+.faq-item.active .faq-answer {
+    padding-bottom: 1rem;
+}
+
 .footer {
     text-align: center;
-    padding: 1.5rem 1.25rem;
+    padding: 2rem 1.25rem 1.5rem;
     color: var(--color-muted);
     font-size: 0.9rem;
+    border-top: 1px solid var(--color-border);
+    background: var(--color-surface);
+}
+
+.footer__contacts {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.6rem;
+    margin-bottom: 1rem;
 }
 
 @media (max-width: 600px) {
@@ -356,5 +441,10 @@ a {
 
     .flip-grid {
         grid-template-columns: 1fr;
+    }
+
+    .footer__contacts {
+        flex-direction: column;
+        align-items: center;
     }
 }
