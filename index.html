@@ -4,19 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Сайт-визитка Байрамова Степана Александровича, студента 4 курса Академии IT TOP">
-    <title>Байрамов Степан Александрович — Сайт-визитка</title>
+    <title>Байрамов Степан — Сайт-визитка</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <header class="header">
         <nav class="nav" aria-label="Основная навигация">
-            <a href="#hero" class="nav__logo">БСА</a>
+            <a href="#hero" class="nav__logo">Байрамов Степан</a>
             <ul class="nav__list">
                 <li><a href="#about">О себе</a></li>
                 <li><a href="#projects">Проекты</a></li>
                 <li><a href="#skills">Навыки</a></li>
-                <li><a href="#contacts">Контакты</a></li>
+                <li><a href="https://t.me/KayYs0" target="_blank" rel="noopener noreferrer">Контакты</a></li>
             </ul>
         </nav>
     </header>
@@ -24,19 +24,23 @@
     <main>
         <section id="hero" class="hero">
             <div class="hero__content">
-                <div class="hero__avatar" aria-hidden="true">БС</div>
-                <h1 class="hero__title">Байрамов Степан Александрович</h1>
-                <p class="hero__subtitle">Студент 4 курса Академии IT TOP. Пишу на C#, разбираюсь с WPF.</p>
-                <a href="#contacts" class="btn">Связаться со мной</a>
+                <h1 class="hero__title">Байрамов Степан</h1>
+                <p class="hero__role">Разработчик на C# и WPF</p>
+                <p class="hero__desc">Студент 4 курса Академии IT TOP. Делаю десктопные приложения на C#, люблю аккуратную логику и понятные интерфейсы.</p>
+                <div class="hero__actions">
+                    <a href="https://t.me/KayYs0" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Написать в Telegram</a>
+                    <a href="https://github.com/Sevidem" target="_blank" rel="noopener noreferrer" class="btn btn--outline">Профиль на GitHub</a>
+                    <a href="mailto:gorilla22871@gmail.com" class="btn btn--outline">gorilla22871@gmail.com</a>
+                </div>
             </div>
         </section>
 
         <section id="about" class="section">
             <h2 class="section__title">О себе</h2>
             <div class="section__content">
-                <p>Меня зовут Степан, учусь на 4 курсе Академии IT TOP. Основное направление — C#, больше всего нравится работать с WPF.</p>
-                <p>В учёбе проходили ООП, коллекции, LINQ, привязки данных и работу с файлами. Веб-разработка даётся тяжелее, HTML и CSS знаю на базовом уровне — хватило для этого сайта.</p>
-                <p>В свободное время стараюсь писать больше учебных проектов на C#, чтобы набить руку.</p>
+                <p>Учусь в Академии IT TOP на 4 курсе, направление — разработка программного обеспечения. Основной язык — C#, больше всего нравится WPF.</p>
+                <p>В учёбе проходил ООП, коллекции, LINQ, привязки данных и работу с файлами. Веб-разработка даётся сложнее, но базовый HTML и CSS освоил — хватило, чтобы собрать этот сайт.</p>
+                <p>В свободное время пишу небольшие учебные проекты на C#, чтобы набить руку и лучше понимать, как устроены приложения изнутри.</p>
             </div>
         </section>
 
@@ -50,7 +54,7 @@
                         </div>
                         <div class="flip-card__back">
                             <h3 class="flip-card__title">Учёт задач на WPF</h3>
-                            <p class="flip-card__desc">Небольшая программа для списка задач. Записи можно добавлять, менять, удалять и фильтровать. Интерфейс на XAML, данные подключены через Binding, логика вынесена по MVVM. Список сохраняется в файл.</p>
+                            <p class="flip-card__desc">Небольшая программа для списка задач: добавление, редактирование, удаление и фильтрация записей. Интерфейс на XAML, данные связаны через Binding, логика вынесена по MVVM. Список сохраняется в файл.</p>
                             <p class="flip-card__tech">C#, WPF, XAML, MVVM</p>
                         </div>
                     </div>
@@ -63,7 +67,7 @@
                         </div>
                         <div class="flip-card__back">
                             <h3 class="flip-card__title">Библиотека классов и LINQ</h3>
-                            <p class="flip-card__desc">Учебная работа по ООП: несколько классов с наследованием и интерфейсами. Плюс сортировка, фильтрация и группировка коллекций через LINQ.</p>
+                            <p class="flip-card__desc">Работа по ООП: несколько классов с наследованием и интерфейсами. Плюс сортировка, фильтрация и группировка коллекций через LINQ.</p>
                             <p class="flip-card__tech">C#, ООП, LINQ, коллекции</p>
                         </div>
                     </div>
@@ -76,7 +80,7 @@
                         </div>
                         <div class="flip-card__back">
                             <h3 class="flip-card__title">Сайт-визитка</h3>
-                            <p class="flip-card__desc">Эта страница. Сделана на HTML и CSS, карточки раскрываются по клику. Код лежит в GitHub, опубликовано через GitHub Pages.</p>
+                            <p class="flip-card__desc">Эта страница. Сделана на HTML и CSS, карточки переворачиваются по клику. Код лежит в GitHub, сайт опубликован через GitHub Pages.</p>
                             <p class="flip-card__tech">HTML5, CSS3, JavaScript, Git</p>
                         </div>
                     </div>
@@ -178,29 +182,11 @@
                         </div>
                         <div class="flip-card__back">
                             <h3 class="flip-card__title">Архитектура</h3>
-                            <p class="flip-card__desc">Стараюсь делить код на логику, интерфейс и данные.</p>
+                            <p class="flip-card__desc">Разделение кода на логику, интерфейс и данные.</p>
                         </div>
                     </div>
                 </div>
             </div>
-        </section>
-
-        <section id="contacts" class="section section--alt">
-            <h2 class="section__title">Контакты</h2>
-            <ul class="contacts-list" role="list">
-                <li>
-                    <span class="contacts-label">Email:</span>
-                    <a href="mailto:gorilla22871@gmail.com">gorilla22871@gmail.com</a>
-                </li>
-                <li>
-                    <span class="contacts-label">GitHub:</span>
-                    <a href="https://github.com/Sevidem" target="_blank" rel="noopener noreferrer">github.com/Sevidem</a>
-                </li>
-                <li>
-                    <span class="contacts-label">Telegram:</span>
-                    <a href="https://t.me/KayYs0" target="_blank" rel="noopener noreferrer">@KayYs0</a>
-                </li>
-            </ul>
         </section>
     </main>
 
