@@ -16,6 +16,7 @@
                 <li><a href="#about">О себе</a></li>
                 <li><a href="#projects">Проекты</a></li>
                 <li><a href="#skills">Навыки</a></li>
+                <li><a href="#contacts">Контакты</a></li>
             </ul>
         </nav>
     </header>
@@ -40,51 +41,46 @@
                 <p>В учёбе проходил ООП, коллекции, LINQ, привязки данных и работу с файлами. Веб-разработка даётся сложнее, но базовый HTML и CSS освоил — хватило, чтобы собрать этот сайт.</p>
                 <p>В свободное время пишу небольшие учебные проекты на C#, чтобы набить руку и лучше понимать, как устроены приложения изнутри.</p>
             </div>
-            <div class="contact-row">
-                <a href="https://t.me/KayYs0" target="_blank" rel="noopener noreferrer" class="contact-pill">Telegram: @KayYs0</a>
-                <a href="https://github.com/Sevidem" target="_blank" rel="noopener noreferrer" class="contact-pill">GitHub: Sevidem</a>
-                <a href="mailto:gorilla22871@gmail.com" class="contact-pill">gorilla22871@gmail.com</a>
-            </div>
         </section>
 
         <section id="projects" class="section section--alt">
             <h2 class="section__title">Учебные проекты</h2>
             <div class="flip-grid">
-                <div class="flip-card" tabindex="0" role="button" aria-expanded="false">
+                <div class="flip-card" tabindex="0" role="button" aria-expanded="false" onclick="this.classList.toggle('flipped')">
                     <div class="flip-card__inner">
                         <div class="flip-card__front">
-                            <span class="flip-card__icon">?</span>
+                            <span class="flip-card__name">Учёт задач</span>
                         </div>
                         <div class="flip-card__back">
                             <h3 class="flip-card__title">Учёт задач на WPF</h3>
-                            <p class="flip-card__desc">Небольшая программа для списка задач: добавление, редактирование, удаление и фильтрация записей. Интерфейс на XAML, данные связаны через Binding, логика вынесена по MVVM. Список сохраняется в файл.</p>
+                            <p class="flip-card__desc">Десктопная программа для ведения списка задач: добавление, редактирование, удаление и фильтрация записей. Интерфейс описан на XAML, данные связаны с логикой через Binding, архитектура разделена по паттерну MVVM. Список задач сохраняется в локальный файл. Также добавлена проверка на пустые поля и обработка ошибок ввода.</p>
                             <p class="flip-card__tech">C#, WPF, XAML, MVVM</p>
                         </div>
                     </div>
                 </div>
 
-                <div class="flip-card" tabindex="0" role="button" aria-expanded="false">
+                <div class="flip-card" tabindex="0" role="button" aria-expanded="false" onclick="this.classList.toggle('flipped')">
                     <div class="flip-card__inner">
                         <div class="flip-card__front">
-                            <span class="flip-card__icon">?</span>
+                            <span class="flip-card__name">Классы и LINQ</span>
                         </div>
                         <div class="flip-card__back">
                             <h3 class="flip-card__title">Библиотека классов и LINQ</h3>
-                            <p class="flip-card__desc">Работа по ООП: несколько классов с наследованием и интерфейсами. Плюс сортировка, фильтрация и группировка коллекций через LINQ.</p>
+                            <p class="flip-card__desc">Учебная работа по объектно-ориентированному программированию. Реализована иерархия классов с наследованием и интерфейсами, переопределением методов. Отдельно отработаны запросы LINQ: сортировка, фильтрация и группировка коллекций, а также обработка исключений.</p>
                             <p class="flip-card__tech">C#, ООП, LINQ, коллекции</p>
                         </div>
                     </div>
                 </div>
 
-                <div class="flip-card" tabindex="0" role="button" aria-expanded="false">
+                <div class="flip-card" tabindex="0" role="button" aria-expanded="false" onclick="this.classList.toggle('flipped')">
                     <div class="flip-card__inner">
                         <div class="flip-card__front">
-                            <span class="flip-card__icon">?</span>
+                            <span class="flip-card__name">Сайт-визитка</span>
                         </div>
                         <div class="flip-card__back">
                             <h3 class="flip-card__title">Сайт-визитка</h3>
-                            <p class="flip-card__desc">Эта страница. Сделана на HTML и CSS, карточки переворачиваются по клику. Код лежит в GitHub, сайт опубликован через GitHub Pages.</p>
-                            <p class="flip-card__tech">HTML5, CSS3, JavaScript, Git</p>
+                            <p class="flip-card__desc">Та страница, которую вы сейчас открыли. Сделана на семантическом HTML5 и CSS3, адаптируется под экраны разной ширины. Карточки переворачиваются по клику благодаря CSS 3D-трансформациям и небольшому скрипту. Проект хранится в GitHub и опубликован через GitHub Pages.</p>
+                            <p class="flip-card__tech">HTML5, CSS3, JavaScript, Git, GitHub Pages</p>
                         </div>
                     </div>
                 </div>
@@ -94,101 +90,110 @@
         <section id="skills" class="section">
             <h2 class="section__title">Навыки</h2>
             <div class="flip-grid">
-                <div class="flip-card" tabindex="0" role="button" aria-expanded="false">
+                <div class="flip-card" tabindex="0" role="button" aria-expanded="false" onclick="this.classList.toggle('flipped')">
                     <div class="flip-card__inner">
                         <div class="flip-card__front">
-                            <span class="flip-card__icon">?</span>
+                            <span class="flip-card__name">C# и .NET</span>
                         </div>
                         <div class="flip-card__back">
                             <h3 class="flip-card__title">C# и .NET</h3>
-                            <p class="flip-card__desc">Основной язык и платформа для учебных проектов.</p>
+                            <p class="flip-card__desc">Основной язык программирования и платформа для учебных проектов. На C# пишут десктопные приложения, игры (Unity), веб-сервисы и корпоративные системы. В учёбе применял для создания оконных приложений, работы с файлами и коллекциями, обработки исключений.</p>
                         </div>
                     </div>
                 </div>
 
-                <div class="flip-card" tabindex="0" role="button" aria-expanded="false">
+                <div class="flip-card" tabindex="0" role="button" aria-expanded="false" onclick="this.classList.toggle('flipped')">
                     <div class="flip-card__inner">
                         <div class="flip-card__front">
-                            <span class="flip-card__icon">?</span>
+                            <span class="flip-card__name">WPF и XAML</span>
                         </div>
                         <div class="flip-card__back">
                             <h3 class="flip-card__title">WPF и XAML</h3>
-                            <p class="flip-card__desc">Десктопные интерфейсы и привязка данных.</p>
+                            <p class="flip-card__desc">Технология для создания красивых десктопных интерфейсов на Windows. Применяется в корпоративном ПО, банковских системах и внутренних инструментах. В проектах использовал привязку данных, стили, шаблоны и разделение логики по MVVM.</p>
                         </div>
                     </div>
                 </div>
 
-                <div class="flip-card" tabindex="0" role="button" aria-expanded="false">
+                <div class="flip-card" tabindex="0" role="button" aria-expanded="false" onclick="this.classList.toggle('flipped')">
                     <div class="flip-card__inner">
                         <div class="flip-card__front">
-                            <span class="flip-card__icon">?</span>
+                            <span class="flip-card__name">ООП</span>
                         </div>
                         <div class="flip-card__back">
-                            <h3 class="flip-card__title">ООП</h3>
-                            <p class="flip-card__desc">Классы, наследование, интерфейсы, базовые паттерны.</p>
+                            <h3 class="flip-card__title">ООП и паттерны</h3>
+                            <p class="flip-card__desc">Объектно-ориентированный подход лежит в основе большинства современных языков и крупных проектов. Применяется при проектировании архитектуры, классов и интерфейсов. В учёбе использовал наследование, полиморфизм и базовые паттерны для организации кода.</p>
                         </div>
                     </div>
                 </div>
 
-                <div class="flip-card" tabindex="0" role="button" aria-expanded="false">
+                <div class="flip-card" tabindex="0" role="button" aria-expanded="false" onclick="this.classList.toggle('flipped')">
                     <div class="flip-card__inner">
                         <div class="flip-card__front">
-                            <span class="flip-card__icon">?</span>
+                            <span class="flip-card__name">LINQ</span>
                         </div>
                         <div class="flip-card__back">
-                            <h3 class="flip-card__title">LINQ</h3>
-                            <p class="flip-card__desc">Фильтрация, сортировка и группировка коллекций.</p>
+                            <h3 class="flip-card__title">Работа с коллекциями и LINQ</h3>
+                            <p class="flip-card__desc">LINQ применяется для выборки, фильтрации и преобразования данных в C#-приложениях: отчёты, списки, таблицы. В учебных проектах использовал для сортировки, фильтрации и группировки коллекций без громоздких циклов.</p>
                         </div>
                     </div>
                 </div>
 
-                <div class="flip-card" tabindex="0" role="button" aria-expanded="false">
+                <div class="flip-card" tabindex="0" role="button" aria-expanded="false" onclick="this.classList.toggle('flipped')">
                     <div class="flip-card__inner">
                         <div class="flip-card__front">
-                            <span class="flip-card__icon">?</span>
+                            <span class="flip-card__name">Git и GitHub</span>
                         </div>
                         <div class="flip-card__back">
                             <h3 class="flip-card__title">Git и GitHub</h3>
-                            <p class="flip-card__desc">Коммиты, пуш и публикация проектов.</p>
+                            <p class="flip-card__desc">Система контроля версий используется во всех командах разработки. На GitHub храню учебные проекты, отслеживаю изменения и публикую сайты через GitHub Pages. Освоил коммиты, пуш и работу с ветками на базовом уровне.</p>
                         </div>
                     </div>
                 </div>
 
-                <div class="flip-card" tabindex="0" role="button" aria-expanded="false">
+                <div class="flip-card" tabindex="0" role="button" aria-expanded="false" onclick="this.classList.toggle('flipped')">
                     <div class="flip-card__inner">
                         <div class="flip-card__front">
-                            <span class="flip-card__icon">?</span>
+                            <span class="flip-card__name">Visual Studio</span>
                         </div>
                         <div class="flip-card__back">
                             <h3 class="flip-card__title">Visual Studio</h3>
-                            <p class="flip-card__desc">Основная среда разработки.</p>
+                            <p class="flip-card__desc">Основная среда разработки для C# и .NET. Применяется для написания, отладки и тестирования приложений. Использую отладчик, точки останова, рефакторинг и интеграцию с Git.</p>
                         </div>
                     </div>
                 </div>
 
-                <div class="flip-card" tabindex="0" role="button" aria-expanded="false">
+                <div class="flip-card" tabindex="0" role="button" aria-expanded="false" onclick="this.classList.toggle('flipped')">
                     <div class="flip-card__inner">
                         <div class="flip-card__front">
-                            <span class="flip-card__icon">?</span>
+                            <span class="flip-card__name">HTML и CSS</span>
                         </div>
                         <div class="flip-card__back">
-                            <h3 class="flip-card__title">HTML/CSS</h3>
-                            <p class="flip-card__desc">Базовый уровень, в рамках учёбы.</p>
+                            <h3 class="flip-card__title">HTML и CSS</h3>
+                            <p class="flip-card__desc">Основа любой веб-страницы. Применяются для создания разметки, стилей и адаптивной вёрстки сайтов. В рамках учёбы освоил семантические теги, Flexbox, Grid и медиа-запросы, что позволило сделать этот сайт.</p>
                         </div>
                     </div>
                 </div>
 
-                <div class="flip-card" tabindex="0" role="button" aria-expanded="false">
+                <div class="flip-card" tabindex="0" role="button" aria-expanded="false" onclick="this.classList.toggle('flipped')">
                     <div class="flip-card__inner">
                         <div class="flip-card__front">
-                            <span class="flip-card__icon">?</span>
+                            <span class="flip-card__name">Архитектура</span>
                         </div>
                         <div class="flip-card__back">
-                            <h3 class="flip-card__title">Архитектура</h3>
-                            <p class="flip-card__desc">Разделение кода на логику, интерфейс и данные.</p>
+                            <h3 class="flip-card__title">Архитектура приложений</h3>
+                            <p class="flip-card__desc">Разделение приложения на логику, интерфейс и данные применяется в любых крупных проектах. В учебных работах использовал MVVM для WPF-приложений, чтобы код было проще расширять и поддерживать.</p>
                         </div>
                     </div>
                 </div>
+            </div>
+        </section>
+
+        <section id="contacts" class="section section--alt">
+            <h2 class="section__title">Контакты</h2>
+            <div class="contact-row">
+                <a href="https://t.me/KayYs0" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Написать в Telegram</a>
+                <a href="https://github.com/Sevidem" target="_blank" rel="noopener noreferrer" class="btn btn--outline">Профиль на GitHub</a>
+                <a href="mailto:gorilla22871@gmail.com" class="btn btn--outline">gorilla22871@gmail.com</a>
             </div>
         </section>
     </main>
